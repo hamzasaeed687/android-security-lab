@@ -7,3 +7,4 @@ local.properties
 build/
 */build/
 logs/*
+controller/certs/
